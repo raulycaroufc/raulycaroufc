@@ -2,7 +2,7 @@
 
 💻 UI/UX Designer | 🧠 Prototipagem | ✨ Desenvolvimento Web e Mobile
 
-Graduando em **Design Digital** desde de 2023 na Universidade Federal do Ceará. Minha base vem do design gráfico e mídias sociais, onde adquiri experiência em criação de identidade visual, marketing digital e peças para redes sociais. Atualmente, meu foco principal é a **experiência do usuário (UX)**, **interface do usuário (UI)** e o desenvolvimento web e mobile.
+Graduando, desde de 2023, em **Design Digital**  na Universidade Federal do Ceará - Campus Quixadá. Minha base vem do design gráfico e mídias sociais, onde adquiri experiência em criação de identidade visual, marketing digital e peças para redes sociais. Atualmente, meu foco principal é a **experiência do usuário (UX)**, **interface do usuário (UI)** e o desenvolvimento web e mobile.
 
 Em um mundo de distrações, o design não busca atenção, mas sim uma conexão genuína. Para mim, a essência do design vai além da estética: é sobre criar experiências que fazem as pessoas se sentirem ouvidas, valorizadas e compreendidas.
 
@@ -17,28 +17,61 @@ Em um mundo de distrações, o design não busca atenção, mas sim uma conexão
 
 ---
 
-### Ferramentas e Tecnologias
-<table><tr><td valign="top" width="33%">
-
-<div align="center">
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" /></a>
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>
-<a href="https://www.adobe.com/in/products/photoshop.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg" alt="Photoshop" height="50" /></a>
-</div>
-
-</td><td valign="top" width="33%">
-
-</td><td valign="top" width="33%">
-
-</td></tr></table>
+---
 
 ---
 
-## Fale Comigo!
+### Ferramentas e Tecnologias
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://reactjs.org/" target="_blank">
+        <img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" />
+      </a>
+      <br>React
+    </td>
+    <td align="center" valign="top">
+      <a href="https://www.w3schools.com/css/" target="_blank">
+        <img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" />
+      </a>
+      <br>CSS3
+    </td>
+    <td align="center" valign="top">
+      <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank">
+        <img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" />
+      </a>
+      <br>HTML5
+    </td>
+    <td align="center" valign="top">
+      <a href="https://www.javascript.com/" target="_blank">
+        <img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" />
+      </a>
+      <br>JavaScript
+    </td>
+    <td align="center" valign="top">
+      <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank">
+        <img src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" />
+      </a>
+      <br>Illustrator
+    </td>
+    <td align="center" valign="top">
+      <a href="https://www.figma.com/" target="_blank">
+        <img src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" />
+      </a>
+      <br>Figma
+    </td>
+    <td align="center" valign="top">
+      <a href="https://www.adobe.com/in/products/photoshop.html" target="_blank">
+        <img src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg" alt="Photoshop" height="50" />
+      </a>
+      <br>Photoshop
+    </td>
+  </tr>
+</table>
+
+---
+
+### Fale Comigo!
 <div align="center">
 <a href="https://github.com/raulycaroufc" target="_blank">
 <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="github" style="margin-bottom: 5px;" />
