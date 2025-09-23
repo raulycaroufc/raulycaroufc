@@ -2,9 +2,9 @@
 
 💻 UI/UX Designer | 🧠 Prototipagem | ✨ Desenvolvimento Web e Mobile
 
-Graduando, desde de 2023, em **Design Digital**  na Universidade Federal do Ceará - Campus Quixadá. Minha base vem do design gráfico e mídias sociais, onde adquiri experiência em criação de identidade visual, marketing digital e peças para redes sociais. Atualmente, meu foco principal é a **experiência do usuário (UX)**, **interface do usuário (UI)** e o desenvolvimento web e mobile.
+Graduando, desde de 2023, em **Design Digital**  na Universidade Federal do Ceará - Campus Quixadá. Minha base vem do design gráfico e mídias sociais, onde adquiri experiência em criação de identidade visual, marketing digital e peças para redes sociais. Atualmente, meu foco principal é a **experiência do usuário (UX)**, **interface do usuário (UI)** e o desenvolvimento web e mobile. Paralelamente, venho estudando como a inteligência artificial pode ser implementada em meu processo de elaboração de projetos, desde a pesquisa até a implementação final.
 
-Em um mundo de distrações, o design não busca atenção, mas sim uma conexão genuína. Para mim, a essência do design vai além da estética: é sobre criar experiências que fazem as pessoas se sentirem ouvidas, valorizadas e compreendidas.
+Em um mundo de distrações, o design não busca atenção, mas sim uma conexão. Para mim, a essência do design vai além da estética e funcionalidade: é sobre criar experiências que fazem as pessoas se sentirem ouvidas, valorizadas e compreendidas.
 
 ---
 
