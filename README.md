@@ -10,14 +10,8 @@ Em um mundo de distrações, o design não busca atenção, mas sim uma conexão
 
 ### Minhas Habilidades
 
-* [cite_start]**UX/UI**: Tenho conhecimento em **usabilidade**, **acessibilidade** e **prototipagem**[cite: 50]. [cite_start]Participei de um curso de Experiência do Usuário, onde desenvolvi um protótipo completo, da pesquisa à alta fidelidade[cite: 49].
+* **UX/UI**: Tenho conhecimento em **usabilidade**, **acessibilidade** e **prototipagem**. Participei de um curso de Experiência do Usuário, onde desenvolvi um protótipo completo, da pesquisa à alta fidelidade.
 * **Desenvolvimento Web/Mobile**: Busco aplicar meus conhecimentos de design no desenvolvimento de interfaces, com foco em otimizar a experiência do usuário em plataformas web e mobile.
-
----
-
----
-
----
 
 ---
 
@@ -26,43 +20,43 @@ Em um mundo de distrações, o design não busca atenção, mas sim uma conexão
   <tr>
     <td align="center" valign="top">
       <a href="https://reactjs.org/" target="_blank">
-        <img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" />
+        <img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" width="50" />
       </a>
       <br>React
     </td>
     <td align="center" valign="top">
       <a href="https://www.w3schools.com/css/" target="_blank">
-        <img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" />
+        <img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" width="50" />
       </a>
       <br>CSS3
     </td>
     <td align="center" valign="top">
       <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank">
-        <img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" />
+        <img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" width="50" />
       </a>
       <br>HTML5
     </td>
     <td align="center" valign="top">
       <a href="https://www.javascript.com/" target="_blank">
-        <img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" />
+        <img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" width="50" />
       </a>
       <br>JavaScript
     </td>
     <td align="center" valign="top">
       <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank">
-        <img src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" />
+        <img src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" width="50" />
       </a>
       <br>Illustrator
     </td>
     <td align="center" valign="top">
       <a href="https://www.figma.com/" target="_blank">
-        <img src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" />
+        <img src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" width="50" />
       </a>
       <br>Figma
     </td>
     <td align="center" valign="top">
       <a href="https://www.adobe.com/in/products/photoshop.html" target="_blank">
-        <img src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg" alt="Photoshop" height="50" />
+        <img src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg" alt="Photoshop" height="50" width="50" />
       </a>
       <br>Photoshop
     </td>
