@@ -25,6 +25,12 @@ Em um mundo de distrações, o design não busca atenção, mas sim uma conexão
       <br>React
     </td>
     <td align="center" valign="top">
+      <a href="https://reactjs.org/" target="_blank">
+        <img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" width="50" />
+      </a>
+      <br>React Native
+    </td>
+    <td align="center" valign="top">
       <a href="https://www.w3schools.com/css/" target="_blank">
         <img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" width="50" />
       </a>
